@@ -4,18 +4,20 @@ This is a simple chatting site built using Express, Node.js, React.js, and Socke
 
 # Running Locally 
 
-To run this site locally, it is necessary to install all required npm packages and libraries located in the `requirements.txt` file.
+Use Node.js 24 LTS and npm to run the frontend and backend locally.
 
 ## Cloning 
 
 ```
 git clone https://github.com/farooqashar/chat.git
+cd chat
 ```
 
 ## Installing requirements 
 
 ```
-npm install
+(cd client && npm install)
+(cd server && npm install)
 ```
 
 ## Starting Frontend Server 
@@ -25,7 +27,7 @@ cd client
 npm start
 ```
 
-Locate to `http://localhost:3000/` to see frontend server and open up two windows to try it out yourself. Note that a frontend server is being hosted on Vercel at https://chat-green-psi.vercel.app/ if you want to take a look at it.
+Open `http://localhost:3000/` in two windows to try the chat with the local backend running. The frontend is also hosted at https://chat-green-psi.vercel.app/.
 
 ## Starting Backend Server
 
@@ -43,4 +45,3 @@ The backend server is located at `http://localhost:3002/`.
 **Backend Server Running Status**
 
 ![Backend Server Running Status](https://raw.githubusercontent.com/farooqashar/chat/readme_images/images/backend.png)
-
